@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "echoes",
+  "version": "${version}",
+  "name": "Echoes",
+  "description": "Weave a memory of yourself into time, then snap back along your luminous afterimage.",
+  "authors": ["Daniel & Codex"],
+  "license": "MIT",
+  "icon": "assets/echoes/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.echoes.EchoesMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

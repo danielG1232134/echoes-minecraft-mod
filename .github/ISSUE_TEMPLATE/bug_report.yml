@@ -1,0 +1,59 @@
+name: Сообщить об ошибке
+description: Расскажите о проблеме в моде Echoes / «Отголосок»
+title: "[Ошибка]: "
+labels:
+  - bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Спасибо за сообщение! Чем подробнее описание, тем быстрее получится найти проблему.
+  - type: input
+    id: mod-version
+    attributes:
+      label: Версия мода
+      placeholder: "Например: 1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: minecraft-version
+    attributes:
+      label: Версия Minecraft и Fabric Loader
+      placeholder: "Minecraft 1.21.1, Fabric Loader 0.16.14"
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Что произошло?
+      description: Опишите ошибку своими словами.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку?
+      placeholder: |
+        1. Взять Катушку времени
+        2. Нажать правой кнопкой
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Что должно было произойти?
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Логи или скриншоты
+      description: Перетащите сюда latest.log, crash-report или изображения.
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Проверка
+      options:
+        - label: Я проверил, что похожей ошибки ещё нет в Issues.
+          required: true

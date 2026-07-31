@@ -1,0 +1,18 @@
+{
+  "parent": "echoes:root",
+  "display": {
+    "icon": {"id": "echoes:time_spindle"},
+    "title": {"translate": "advancements.echoes.rewind.title"},
+    "description": {"translate": "advancements.echoes.rewind.description"},
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "has_spindle": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": "echoes:time_spindle"}]}
+    }
+  }
+}

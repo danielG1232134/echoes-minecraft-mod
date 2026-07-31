@@ -1,0 +1,15 @@
+{
+  "item.echoes.echo_shard": "Echo Shard",
+  "item.echoes.time_spindle": "Time Spindle",
+  "block.echoes.resonant_stone": "Resonant Stone",
+  "tooltip.echoes.time_spindle.1": "First use: weave a memory for 8 seconds",
+  "tooltip.echoes.time_spindle.2": "Second use: return to its beginning",
+  "message.echoes.recording": "A memory is being woven…",
+  "message.echoes.rewound": "Time snaps back!",
+  "message.echoes.faded": "The memory faded.",
+  "message.echoes.dimension": "The thread cannot cross dimensions.",
+  "advancements.echoes.root.title": "An Echo in the Crystal",
+  "advancements.echoes.root.description": "Craft an Echo Shard from amethyst and an ender pearl",
+  "advancements.echoes.rewind.title": "I Have Been Here Before",
+  "advancements.echoes.rewind.description": "Craft a Time Spindle and bend your own timeline"
+}

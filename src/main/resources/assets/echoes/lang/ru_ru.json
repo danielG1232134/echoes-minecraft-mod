@@ -1,0 +1,15 @@
+{
+  "item.echoes.echo_shard": "Осколок отголоска",
+  "item.echoes.time_spindle": "Катушка времени",
+  "block.echoes.resonant_stone": "Резонирующий камень",
+  "tooltip.echoes.time_spindle.1": "Первое нажатие: запомнить себя на 8 секунд",
+  "tooltip.echoes.time_spindle.2": "Второе нажатие: вернуться к началу",
+  "message.echoes.recording": "Время запоминает твой след…",
+  "message.echoes.rewound": "Время отмотано!",
+  "message.echoes.faded": "Воспоминание рассеялось.",
+  "message.echoes.dimension": "Нить не проходит между измерениями.",
+  "advancements.echoes.root.title": "Эхо в кристалле",
+  "advancements.echoes.root.description": "Создай осколок отголоска из аметиста и жемчуга Эндера",
+  "advancements.echoes.rewind.title": "Я здесь уже был",
+  "advancements.echoes.rewind.description": "Создай катушку времени и согни собственную временную линию"
+}
