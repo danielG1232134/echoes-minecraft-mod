@@ -69,7 +69,7 @@ public final class TimeMemory {
         player.setAirSupply(snapshot.air());
         level.sendParticles(ParticleTypes.FLASH, player.getX(), player.getY() + 1, player.getZ(),
             1, 0, 0, 0, 0);
-        level.playSound(null, player.blockPosition(), SoundEvents.RESPAWN_ANCHOR_DEPLETE,
+        level.playSound(null, player.blockPosition(), SoundEvents.RESPAWN_ANCHOR_DEPLETE.value(),
             SoundSource.PLAYERS, 0.85f, 1.8f);
         player.displayClientMessage(Component.translatable("message.echoes.rewound")
             .withStyle(ChatFormatting.LIGHT_PURPLE), true);
