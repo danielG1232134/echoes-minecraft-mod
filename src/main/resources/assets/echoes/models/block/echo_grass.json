@@ -1,0 +1,11 @@
+{
+  "ambientocclusion": false,
+  "render_type": "minecraft:cutout",
+  "textures":{"particle":"echoes:block/echo_grass","grass":"echoes:block/echo_grass"},
+  "elements":[
+    {"from":[1,0,7.5],"to":[15,15,8.5],"rotation":{"origin":[8,8,8],"axis":"y","angle":45,"rescale":true},"faces":{"north":{"texture":"#grass"},"south":{"texture":"#grass"}}},
+    {"from":[1,0,7.5],"to":[15,15,8.5],"rotation":{"origin":[8,8,8],"axis":"y","angle":-45,"rescale":true},"faces":{"north":{"texture":"#grass"},"south":{"texture":"#grass"}}},
+    {"from":[3,0,5.5],"to":[13,12,6.5],"faces":{"north":{"texture":"#grass"},"south":{"texture":"#grass"}}},
+    {"from":[3,0,9.5],"to":[13,11,10.5],"faces":{"north":{"texture":"#grass"},"south":{"texture":"#grass"}}}
+  ]
+}

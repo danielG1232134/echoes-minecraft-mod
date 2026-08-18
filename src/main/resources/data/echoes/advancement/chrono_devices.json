@@ -1,0 +1,12 @@
+{
+  "parent": "echoes:root",
+  "criteria": {
+    "has_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {"items": [{"items": "echoes:echo_shard"}]}
+    }
+  },
+  "rewards": {
+    "recipes": ["echoes:distortion_hourglass", "echoes:chrono_beacon"]
+  }
+}

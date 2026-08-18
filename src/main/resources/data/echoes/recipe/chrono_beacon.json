@@ -1,0 +1,1 @@
+{"type":"minecraft:crafting_shaped","category":"redstone","pattern":["RCR","EAE","RCR"],"key":{"R":{"item":"echoes:resonant_stone"},"C":{"item":"minecraft:clock"},"E":{"item":"echoes:echo_shard"},"A":{"item":"minecraft:amethyst_block"}},"result":{"id":"echoes:chrono_beacon","count":1}}

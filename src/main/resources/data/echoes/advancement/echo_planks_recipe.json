@@ -1,0 +1,1 @@
+{"parent":"echoes:root","criteria":{"has_log":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"echoes:echo_log"}]}}},"rewards":{"recipes":["echoes:echo_planks"]}}

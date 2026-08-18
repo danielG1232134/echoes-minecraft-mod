@@ -9,8 +9,10 @@
   "icon": "assets/echoes/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["dev.echoes.EchoesMod"]
+    "main": ["dev.echoes.EchoesMod"],
+    "client": ["dev.echoes.EchoesClient"]
   },
+  "mixins": ["echoes.mixins.json"],
   "depends": {
     "fabricloader": ">=0.16.14",
     "minecraft": "~1.21.1",
