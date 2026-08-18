@@ -1,0 +1,1 @@
+{"parent":"echoes:root","criteria":{"has_shard":{"trigger":"minecraft:inventory_changed","conditions":{"items":[{"items":"echoes:echo_shard"}]}}},"rewards":{"recipes":["echoes:temporal_soil","echoes:echo_sapling","echoes:echo_grass"]}}
